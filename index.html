@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Xeelenja 9:16 - HTML/CSS</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap');
+
+        *{ box-sizing: border-box; margin:0; padding:0; }
+        body {
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background-color:#f0f0f0;
+            font-family: Arial, sans-serif;
+            padding:20px;
+        }
+
+        /* Contenedor principal 9:16 */
+        .invitation-wrap {
+            width: 90vw;
+            max-width: 500px;
+        }
+
+        .invitation-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: calc(100% * 16 / 9); /* 9:16 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 14px;
+            background: linear-gradient(to bottom, #9e6e14, #ffb74d, #9e6e14);
+            color: #fff;
+            text-align: center;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+
+        .content {
+            position: absolute;
+            inset: 0;
+            display:flex;
+            flex-direction:column;
+            justify-content:space-around;
+            padding: 5% 6%;
+        }
+
+        .logo-text { font-size: 2em; color:#00bcd4; }
+        .residential-text { font-size:0.8em; letter-spacing:3px; color:rgba(255,255,255,0.95); }
+        .main-title {
+            font-size:1.5em;
+            font-weight:700;
+            line-height:1.2;
+            padding: 10px 0;
+            background: rgba(255,255,255,0.06);
+            border-radius: 8px;
+            display:inline-block;
+            margin: 0 auto;
+        }
+        .date-time {
+            font-size:1.15em;
+            padding:8px 12px;
+            margin: 10px auto;
+            border:1px solid rgba(255,255,255,0.2);
+            width:80%;
+            max-width:300px;
+            background: rgba(0,0,0,0.18);
+            border-radius:8px;
+        }
+        .script-phrase {
+            font-family: 'Dancing Script', cursive;
+            font-size:2.1em;
+            color:#fff;
+            margin: 14px 0;
+        }
+        .details {
+            font-size:0.78em;
+            line-height:1.4;
+            color: rgba(255,255,255,0.95);
+        }
+
+        /* Botones (debajo de la invitación) */
+        .actions {
+            margin-top:12px;
+            display:flex;
+            gap:12px;
+            justify-content:center;
+            align-items:center;
+            flex-wrap:wrap;
+        }
+
+        .btn {
+            display:inline-flex;
+            align-items:center;
+            gap:8px;
+            text-decoration:none;
+            padding:11px 18px;
+            border-radius:12px;
+            font-weight:700;
+            font-size:15px;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+            transition: transform .15s ease, box-shadow .15s ease;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .btn:active{ transform: translateY(1px); }
+
+        .btn-maps {
+            background: linear-gradient(180deg,#f2c36b,#d79a2e);
+            color:#2b1f12;
+        }
+        .btn-maps:hover {
+            box-shadow: 0 12px 30px rgba(215,154,46,0.25);
+        }
+
+        .btn-confirm {
+            background: rgba(0,0,0,0.18);
+            color:#fff;
+            border: 1px solid rgba(255,255,255,0.12);
+            backdrop-filter: blur(4px);
+        }
+        .btn-confirm:hover {
+            box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+        }
+
+        /* Botón de WhatsApp */
+        .btn-whatsapp {
+            background: linear-gradient(180deg, #25D366, #128C7E);
+            color: white;
+            margin-top: 15px;
+        }
+
+        /* Pequeño badge en móvil para mejor legibilidad */
+        @media (max-width:420px){
+            .script-phrase { font-size:1.6em; }
+            .main-title { font-size:1.15em; padding:8px 10px; }
+            .date-time { font-size:1em; padding:6px 10px; }
+            .btn { font-size:14px; padding:10px 14px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="invitation-wrap">
+
+    <div class="invitation-container" role="group" aria-label="Invitación Xeelenja 9:16">
+        <div class="content">
+            <div>
+                <div class="logo-text">~~ XEELENJA ~~</div>
+                <div class="residential-text">RESIDENCIAL</div>
+                <div style="font-size: 1.05em; margin-top:6px;">1er aniversario</div>
+            </div>
+
+            <div class="main-title">
+                CEREMONIA A LA<br>MADRE TIERRA
+            </div>
+
+            <div class="date-time">
+                08 de noviembre • 12 hrs
+            </div>
+
+            <div class="script-phrase">
+                Celebramos el ciclo que nos une
+            </div>
+
+            <div class="details">
+                <p style="margin-bottom:8px;"><strong>CÓDIGO DE VESTIMENTA:</strong> Blanco.</p>
+                <p style="font-size:0.82em;">LUGAR: Residencial Xeelenja, Súper manzana 117, manzana 01, lote 10, Ignacio Zaragoza Lote 14, 77539 Cancún, Q.R.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botones abajo -->
+    <div class="actions" role="toolbar" aria-label="Acciones de invitación">
+        <!-- Link de Google Maps (tu enlace) -->
+        <a class="btn btn-maps" href="https://www.google.com/maps/place/Residencial+Xeelenja+Cancún,+Súper+manzana+117,+manzana+01,+lote+10,+Ignacio+Zaragoza+Lote+14,+77539+Cancún,+Q.R./@21.1272964,-86.9535805,15z/data=!4m6!3m5!1s0x8f4dd51405e715cf:0xd2a854dbc25194c1!8m2!3d21.1278787!4d-86.9535805!16s%2Fg%2F11wh_g8d62?utm_campaign=ml-ardl-aht_2025&g_ep=Eg1tbF8yMDI1MTAzMF8wIJvbDyoASAJQAQ%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="Ver en Google Maps">
+            📍 Ver en Google Maps
+        </a>
+
+        <!-- Link de confirmación (tu formulario) -->
+        <a class="btn btn-confirm" href="https://forms.gle/jpDFXagZmWmTWGeU7" target="_blank" rel="noopener noreferrer" aria-label="Confirmar asistencia">
+            ✅ Confirmar asistencia
+        </a>
+    </div>
+
+    <!-- Botón de WhatsApp -->
+    <div style="text-align: center; margin-top: 15px;">
+        <a class="btn btn-whatsapp" href="https://wa.me/?text=¡Te%20invito%20a%20nuestra%20Ceremonia%20a%20la%20Madre%20Tierra!%20Mira%20la%20invitación:%20[PON_TU_URL_AQUÍ]" target="_blank" rel="noopener noreferrer">
+            📱 Compartir por WhatsApp
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
